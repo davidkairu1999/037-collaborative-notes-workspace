@@ -1,6 +1,6 @@
 # Verification record
 
-Date: **2026-12-02**. All local implementation checks passed; source publication and matching CI remain pending. All workspaces, notes and editor labels are fictional; tests use isolated local databases.
+Date: **2026-12-02**. **Implemented — local verification and source release PASS.** The published application commit has a matching successful CI run. All workspaces, notes and editor labels are fictional; tests use isolated local databases.
 
 | Check | Actual result |
 | --- | --- |
@@ -8,7 +8,7 @@ Date: **2026-12-02**. All local implementation checks passed; source publication
 | Backend lint/format/consistency/audit | Ruff lint/format passed for 14 files; pip check passed; all 52 pinned packages audited with zero known vulnerabilities |
 | Source/wheel builds and clean installed-wheel verification | No-isolation builds passed; fresh installed-wheel CLI/HTTP checks passed for note CRUD, no-op revisions, stale edit/delete, deleted-note handling, sync and restart persistence |
 | Frontend tests | 35 Vitest tests passed across four files, including seven focused synchronization-hook cases |
-| Frontend coverage | Statements 358/405 (88.39%); branches 307/348 (88.21%); functions 95/118 (80.50%); lines 162/168 (96.42%) |
+| Frontend local coverage | Statements 358/405 (88.39%); branches 307/348 (88.21%); functions 95/118 (80.50%); lines 162/168 (96.42%) |
 | Frontend install/lint/typecheck/build/audit | npm ci installed 207 packages and audited 208; ESLint, strict TypeScript, production build and npm audit passed with zero known vulnerabilities |
 | Actual two-client browser workflows | Nine Playwright tests passed in 17.8 seconds on the production frontend and real API/SQLite |
 | Three-width keyboard/axe/overflow checks | 375/768/1440px passed: zero axe violations, no document overflow or page errors; skip-link/dialog focus/Escape verified |
@@ -38,8 +38,13 @@ Coverage measures executed code, not correctness. Dependency audits concern know
 
 | Release evidence | State |
 | --- | --- |
-| Public repository and ownership | Pending |
-| Verified application commit and matching CI | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository and ownership | [davidkairu1999/037-collaborative-notes-workspace](https://github.com/davidkairu1999/037-collaborative-notes-workspace), verified public owner and `main` |
+| Verified application commit | [`ee5216b0f47688dd59e1218cb7eebddacc330335`](https://github.com/davidkairu1999/037-collaborative-notes-workspace/commit/ee5216b0f47688dd59e1218cb7eebddacc330335); all 56 remote file blobs matched local source/screenshots, with a clean synchronized tree |
+| Matching successful CI | [Full-stack verification — run 46968878071](https://github.com/davidkairu1999/037-collaborative-notes-workspace/actions/runs/46968878071) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+The matching CI logs confirm 93 pytest tests in 4.28 seconds, 35 Vitest tests and nine Playwright tests in 21.8 seconds, clean dependency audits, package builds and installed-wheel verification including restart persistence. The 17.8-second browser timing above describes the separate local run. CI checked 15 Python files, including the root safeguard script; the local backend check covered 14 files.
+
+The verified CI coverage artifact (ID `15653632690`) measured frontend statements at 359/405 (88.64%), compared with the separate local measurement of 358/405 (88.39%). Both recorded branches 307/348 (88.21%), functions 95/118 (80.50%) and lines 162/168 (96.42%). These are distinct observed runs; no cause for the statement difference is asserted. See [release evidence](release.md) for the verified application revision and subsequent documentation checkpoint distinction.
 
 Personal review, walkthrough and independent history/restore remain pending.

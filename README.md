@@ -2,7 +2,7 @@
 
 Project 037 of Project 100, Level 4 — Full-Stack Engineering. A React/TypeScript and FastAPI local notes workspace backed by SQLite, with revision checks, bounded synchronization and explicit conflict resolution across multiple browser clients.
 
-Local implementation and verification passed: 93 backend tests, 35 frontend tests and nine real full-stack browser tests. Source publication and matching CI are pending. Personal documentation review, walkthrough and independent practice remain pending.
+**Implemented — local verification and source release PASS.** The published application passed 93 backend tests, 35 frontend tests and nine real full-stack browser tests in matching CI. See the [verified release checkpoint](docs/release.md). Personal documentation review, walkthrough and independent practice remain pending.
 
 ## Install and run
 

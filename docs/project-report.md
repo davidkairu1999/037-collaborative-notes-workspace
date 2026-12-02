@@ -4,14 +4,14 @@ Date: **2026-12-02**. Level 4 — Full-Stack Engineering. Product label: **Margi
 
 ## Delivery status
 
-**PARTIAL — local implementation and verification passed; source publication and matching CI pending.** Personal learning remains pending. The project is not Completed.
+**Implemented — PASS for implementation, local verification and source publication with matching CI.** Personal learning remains pending. The project is not Completed.
 
 | Release evidence | State |
 | --- | --- |
-| Intended repository | `davidkairu1999/037-collaborative-notes-workspace`; publication pending |
-| Verified application commit | Pending |
-| Matching successful workflow | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository | [davidkairu1999/037-collaborative-notes-workspace](https://github.com/davidkairu1999/037-collaborative-notes-workspace) |
+| Verified application commit | [`ee5216b0f47688dd59e1218cb7eebddacc330335`](https://github.com/davidkairu1999/037-collaborative-notes-workspace/commit/ee5216b0f47688dd59e1218cb7eebddacc330335) |
+| Matching successful workflow | [Full-stack verification — run 46968878071](https://github.com/davidkairu1999/037-collaborative-notes-workspace/actions/runs/46968878071) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
 | Documentation review / walkthrough / independent change | Pending |
 
 ## Implementation and architecture
@@ -27,11 +27,11 @@ One write transaction compares revisions, saves/deletes notes and increments the
 | Backend tests and coverage | 93 passed; statements 374/393 (95.17%), branches 80/86 (93.02%); runtime modules measured 100%, CLI exercised separately |
 | Backend quality/audit/packaging | Ruff lint/format and pip check passed; all 52 pinned packages audited with zero known vulnerabilities; no-isolation source/wheel builds passed |
 | Clean installed-wheel verification | Passed from isolated site-packages through real CLI/HTTP: CRUD, current no-op, stale edit/delete, deleted-note handling, sync and process-restart persistence |
-| Frontend tests and coverage | 35 passed across four files; statements 358/405 (88.39%), branches 307/348 (88.21%), functions 95/118 (80.50%), lines 162/168 (96.42%) |
+| Frontend tests and coverage | 35 passed across four files; local statements 358/405 (88.39%), CI statements 359/405 (88.64%); both runs branches 307/348 (88.21%), functions 95/118 (80.50%), lines 162/168 (96.42%) |
 | Frontend quality/build/audit | Reproducible npm install, lint, strict TypeScript and production build passed; npm audit reported zero known vulnerabilities |
 | Actual two-context browser workflows | Nine tests passed in 17.8 seconds: real synchronization, conflicts/draft preservation, explicit merge/save, stale deletion, deleted-draft recovery, complete snapshot cursor, CRUD/reload, concurrent revisions and network recovery |
 | Responsive/accessibility/screenshots | 375/768/1440px passed keyboard/focus, zero axe violations, no document overflow/page errors; all three actual pristine screenshots visually reviewed |
-| Published source and matching CI | Pending |
+| Published source and matching CI | Passed at the verified application commit; all 56 remote file blobs matched, clean synchronized tree; successful logs confirm 93 backend / 35 frontend / nine browser tests and audits/package checks |
 
 No unexecuted check is claimed as passing. See [verification](verification.md) for measured scope and [demonstration](demo.md) for reproducible workflows and actual screenshots.
 
@@ -51,6 +51,6 @@ No unexecuted check is claimed as passing. See [verification](verification.md) f
 
 The independent challenge is **immutable note revision history and safe restore that creates a new revision**. It remains unimplemented. Personal documentation review, walkthrough and independent change remain pending.
 
-Draft résumé evidence, supported by local execution: **Built a React/TypeScript and FastAPI notes workspace with SQLite persistence, optimistic revisions, consistent polling snapshots and explicit conflict resolution; verified preserved drafts, manual merge and stale deletion through two real browser contexts, with 93 backend, 35 frontend and nine browser tests.**
+Résumé evidence, supported by verified implementation and publication: **Built and published a React/TypeScript and FastAPI notes workspace with SQLite persistence, optimistic revisions, consistent polling snapshots and explicit conflict resolution; verified preserved drafts, manual merge and stale deletion through two real browser contexts, with 93 backend, 35 frontend, nine browser tests and successful CI.**
 
-Source publication remains pending at this record. Do not infer independently completed learning from the delivered implementation.
+Do not infer independently completed learning from the delivered implementation. The [release checkpoint](release.md) records the immutable application revision; the final documentation-checkpoint SHA and subsequent shared integration evidence belong in the consolidated batch report after their own verification.

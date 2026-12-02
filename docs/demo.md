@@ -22,7 +22,7 @@ Open `http://127.0.0.1:8037` in two separate browser windows or contexts. A fres
 6. Delete a note while the other client holds a draft. Preserve that text as a new note, then save explicitly to allocate a different identifier.
 7. Interrupt a request, retain the draft and reconnect/retry. Reload after a successful save to verify persistence.
 
-Nine real browser tests passed, including the two-context workflows above; see [verification](verification.md) for scope and measured results. Source publication and matching CI remain pending. Immutable revision history and safe restore remain unimplemented independent practice.
+Nine real browser tests passed, including the two-context workflows above; see [verification](verification.md) for scope and measured results. The published application and matching CI passed; the [release checkpoint](release.md) records the immutable source revision. Immutable revision history and safe restore remain unimplemented independent practice.
 
 ## Screenshots
 
