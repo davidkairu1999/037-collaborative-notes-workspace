@@ -1,0 +1,4 @@
+import type { Note } from './api';
+export default function VersionComparison({ title, content, baseRevision, latest }: { title: string; content: string; baseRevision: number; latest: Note | null }) {
+  return <div className="version-comparison"><section aria-label="Your draft"><p className="eyebrow">BASE REVISION {baseRevision}</p><h3>Your draft</h3><h4>{title || 'Untitled draft'}</h4><pre>{content || '(Empty content)'}</pre></section><section aria-label="Latest saved note"><p className="eyebrow">{latest ? `SERVER REVISION ${latest.revision}` : 'REMOVED FROM SERVER'}</p><h3>Latest saved note</h3>{latest ? <><h4>{latest.title}</h4><pre>{latest.content || '(Empty content)'}</pre><p className="small muted">Saved by {latest.editor_label}</p></> : <p>This note no longer exists. Your draft has not been removed.</p>}</section></div>;
+}

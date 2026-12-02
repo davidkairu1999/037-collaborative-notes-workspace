@@ -1,0 +1,124 @@
+{
+  "workspaces": [
+    {
+      "name": "Reading room",
+      "description": "Synthetic reading club workspace.",
+      "id": "w2",
+      "revision": 1,
+      "created_at": "2026-12-01T08:00:00Z"
+    },
+    {
+      "name": "Studio notes",
+      "description": "Fictional shared planning space.",
+      "id": "w1",
+      "revision": 3,
+      "created_at": "2026-12-01T08:00:00Z"
+    }
+  ],
+  "studio": {
+    "workspace": {
+      "name": "Studio notes",
+      "description": "Fictional shared planning space.",
+      "id": "w1",
+      "revision": 3,
+      "created_at": "2026-12-01T08:00:00Z"
+    },
+    "changed": true,
+    "notes": [
+      {
+        "title": "Scratchpad",
+        "content": "<script>alert('demo')</script>\nThis is literal text, never executable HTML.",
+        "editor_label": "Demo Coral",
+        "id": "n3",
+        "workspace_id": "w1",
+        "revision": 1,
+        "created_at": "2026-12-01T11:00:00Z",
+        "updated_at": "2026-12-01T11:00:00Z"
+      },
+      {
+        "title": "Design review",
+        "content": "Use clear labels and generous spacing.\nKeep all demonstration records fictional.",
+        "editor_label": "Demo Cedar",
+        "id": "n2",
+        "workspace_id": "w1",
+        "revision": 1,
+        "created_at": "2026-12-01T10:00:00Z",
+        "updated_at": "2026-12-01T10:00:00Z"
+      },
+      {
+        "title": "Launch checklist",
+        "content": "- Review the mock catalog\n- Test the local demo\n- Record feedback",
+        "editor_label": "Demo Indigo",
+        "id": "n1",
+        "workspace_id": "w1",
+        "revision": 1,
+        "created_at": "2026-12-01T09:00:00Z",
+        "updated_at": "2026-12-01T09:00:00Z"
+      }
+    ]
+  },
+  "reading": {
+    "workspace": {
+      "name": "Reading room",
+      "description": "Synthetic reading club workspace.",
+      "id": "w2",
+      "revision": 1,
+      "created_at": "2026-12-01T08:00:00Z"
+    },
+    "changed": true,
+    "notes": [
+      {
+        "title": "Reading queue",
+        "content": "Fictional book club: discuss a sample chapter next week.",
+        "editor_label": "Demo Indigo",
+        "id": "n4",
+        "workspace_id": "w2",
+        "revision": 1,
+        "created_at": "2026-12-01T12:00:00Z",
+        "updated_at": "2026-12-01T12:00:00Z"
+      }
+    ]
+  },
+  "note": {
+    "title": "Launch checklist",
+    "content": "- Review the mock catalog\n- Test the local demo\n- Record feedback",
+    "editor_label": "Demo Indigo",
+    "id": "n1",
+    "workspace_id": "w1",
+    "revision": 1,
+    "created_at": "2026-12-01T09:00:00Z",
+    "updated_at": "2026-12-01T09:00:00Z"
+  },
+  "notes": [
+    {
+      "title": "Scratchpad",
+      "content": "<script>alert('demo')</script>\nThis is literal text, never executable HTML.",
+      "editor_label": "Demo Coral",
+      "id": "n3",
+      "workspace_id": "w1",
+      "revision": 1,
+      "created_at": "2026-12-01T11:00:00Z",
+      "updated_at": "2026-12-01T11:00:00Z"
+    },
+    {
+      "title": "Design review",
+      "content": "Use clear labels and generous spacing.\nKeep all demonstration records fictional.",
+      "editor_label": "Demo Cedar",
+      "id": "n2",
+      "workspace_id": "w1",
+      "revision": 1,
+      "created_at": "2026-12-01T10:00:00Z",
+      "updated_at": "2026-12-01T10:00:00Z"
+    },
+    {
+      "title": "Launch checklist",
+      "content": "- Review the mock catalog\n- Test the local demo\n- Record feedback",
+      "editor_label": "Demo Indigo",
+      "id": "n1",
+      "workspace_id": "w1",
+      "revision": 1,
+      "created_at": "2026-12-01T09:00:00Z",
+      "updated_at": "2026-12-01T09:00:00Z"
+    }
+  ]
+}
